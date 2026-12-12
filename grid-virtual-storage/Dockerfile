@@ -1,1 +1,1 @@
-FROM techwolfpl/grid-virtual-storage:latest
+FROM techwolfpl/grid-virtual-storage:0.0.11
